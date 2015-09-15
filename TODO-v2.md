@@ -1,7 +1,8 @@
 ## V2 UX & functionality changes from new designs
 
-[ ] New view for activity/logged in landing page + associated queries
-[ ] New model and join tables for "share with the network" messages
+- [ ] New view for activity/logged in landing page + associated queries
+- [ ] New model and join tables for "share with the network" messages
+
 [ ] Endpoint to receive "share with the network" messages
 [ ] Ability to generate profile progress ranks on a User basis
 [ ] "Invite someone" endpoint
