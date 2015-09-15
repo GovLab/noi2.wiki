@@ -16,3 +16,8 @@
 - [ ] Add column for user to indicate whether or not tutorial steps should be shown
 - [ ] Queries to generate visual for "View the Network" pages #1 & #2
 - [ ] For public profile page, provide alternate editable view if user clicks the pencil
+
+## Larger architectural changes
+
+- [ ] Finish multi-language support
+- [ ] Support single DB for all deployments
