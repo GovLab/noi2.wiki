@@ -8,7 +8,7 @@
 - [ ] Ranking of most complete profile at User level
 - [ ] Ranking of most connected at User level
 - [ ] Signup endpoint #1 to receive first name/last name/email/password/confirm
-- [ ] Possibility to show "please check your email" for EMAIL_REGEX activated deployments
+- [ ] Possibility to show "please check your email" for `EMAIL_REGEX` activated deployments
 - [ ] Signup endpoint #2 to receive org/type of org/position/location
 - [ ] Signup endpoint #3 to prompt user to pick innovation area
 - [ ] Expertise endpoints that allow for one-by-one selection of level
