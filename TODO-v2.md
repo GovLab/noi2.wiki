@@ -5,7 +5,7 @@
 - [ ] New view for activity/logged in landing page + associated queries
 - [ ] New model and join tables for "share with the network" messages (1/2 day)
 - [ ] Endpoint to receive "share with the network" messages (1/2 day)
-- [ ] Ability to generate profile progress ranks on a User basis (1 day)
+- [ ] Ability to generate profile progress ranks on a User basis (2 days)
 - [ ] Ranking of most complete profile at User level (1/2 day)
 - [ ] "Invite someone" endpoint (1 day)
 - [ ] Ranking of most connected at User level
