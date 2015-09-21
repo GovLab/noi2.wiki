@@ -13,11 +13,11 @@
 
 ### Signup
 
-- [ ] Signup endpoint #1 to receive first name/last name/email/password/confirm
-- [ ] Possibility to show "please check your email" for `EMAIL_REGEX` activated deployments
-- [ ] Signup endpoint #2 to receive org/type of org/position/location
-- [ ] Signup endpoint #3 to prompt user to pick innovation area
-- [ ] Expertise endpoints that allow for one-by-one selection of level
+- [ ] Signup endpoint #1 to receive first name/last name/email/password/confirm (1/2 day)
+- [ ] Possibility to show "please check your email" for `EMAIL_REGEX` activated deployments (1/2 day)
+- [ ] Signup endpoint #2 to receive org/type of org/position/location (1/2 day)
+- [ ] Signup endpoint #3 to prompt user to pick innovation area (1/2 day)
+- [ ] Expertise endpoints that allow for one-by-one selection of level (2 days)
 - [ ] View ordering to match UX described in doc
 
 ### Other
