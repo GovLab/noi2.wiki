@@ -2,11 +2,11 @@
 
 ### Dashboard/Landing Page
 
-- [ ] New view for activity/logged in landing page + associated queries (1 day)
-- [ ] New model and join tables for "share with the network" messages (1/2 day)
-- [ ] Endpoint to receive "share with the network" messages (1/2 day)
-- [ ] Ability to generate profile progress ranks on a User basis (2 days)
-- [ ] Ranking of most complete profile at User level (1/2 day)
+- [x] New view for activity/logged in landing page + associated queries (1 day)
+- [x] New model and join tables for "share with the network" messages (1/2 day)
+- [x] Endpoint to receive "share with the network" messages (1/2 day)
+- [x] Ability to generate profile progress ranks on a User basis (2 days)
+- [x] Ranking of most complete profile at User level (1/2 day)
 - [ ] "Invite someone" endpoint (1 day)
 - [ ] Ranking of most connected at User level
 - [ ] Add column for user to indicate whether or not tutorial steps should be shown
