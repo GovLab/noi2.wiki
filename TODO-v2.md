@@ -2,7 +2,7 @@
 
 ### Dashboard/Landing Page
 
-- [x] New view for activity/logged in landing page + associated queries (1 day)
+- [X] New view for activity/logged in landing page + associated queries (1 day)
 - [x] New model and join tables for "share with the network" messages (1/2 day)
 - [x] Endpoint to receive "share with the network" messages (1/2 day)
 - [x] Ability to generate profile progress ranks on a User basis (2 days)
