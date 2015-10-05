@@ -13,12 +13,12 @@
 
 ### Signup
 
-- [ ] Signup endpoint #1 to receive first name/last name/email/password/confirm (1/2 day)
+- [x] Signup endpoint #1 to receive first name/last name/email/password/confirm (1/2 day)
 - [ ] Possibility to show "please check your email" for `EMAIL_REGEX` activated deployments (1/2 day)
-- [ ] Signup endpoint #2 to receive org/type of org/position/location (1/2 day)
-- [ ] Signup endpoint #3 to prompt user to pick innovation area (1/2 day)
-- [ ] Expertise endpoints that allow for one-by-one selection of level (2 days)
-- [ ] View ordering to match UX described in doc
+- [x] Signup endpoint #2 to receive org/type of org/position/location (1/2 day)
+- [x] Signup endpoint #3 to prompt user to pick innovation area (1/2 day)
+- [x] Expertise endpoints that allow for one-by-one selection of level (2 days)
+- [x] View ordering to match UX described in doc
 
 ### Other
 
@@ -27,5 +27,5 @@
 
 ## Larger architectural changes
 
-- [ ] Finish multi-language support
+- [x] Finish multi-language support
 - [ ] Support single DB for all deployments
