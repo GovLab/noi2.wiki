@@ -8,7 +8,7 @@
 - [x] Ability to generate profile progress ranks on a User basis (2 days)
 - [x] Ranking of most complete profile at User level (1/2 day)
 - [ ] "Invite someone" endpoint (1 day)
-- [ ] Ranking of most connected at User level
+- [x] Ranking of most connected at User level
 - [ ] Add column for user to indicate whether or not tutorial steps should be shown
 
 ### Signup
