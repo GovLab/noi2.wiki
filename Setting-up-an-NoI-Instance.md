@@ -15,6 +15,24 @@
 
 3. Log into the droplet and follow the [Quick Install](https://github.com/govlab/noi2#quick-install) instructions in the README
 
+  * If SSH keys are set up correctly, you should be able to log in with `ssh root@the.domain.com`.
+
+4. Move to the `stable` version
+
+  * `git checkout stable`
+
 4. Configure the site
 
-  * 
+  * Open up `app/config/local_config.yml` in your text editor of choice
+  * Add the following lines, substituting those in carrots:
+
+```
+MAIL_USERNAME: <Gmail or Gmail-hosted user to send mail from>
+MAIL_PASSWORD: <One-off password for that account>
+NOI_DEPLOY: <Hostname of this deployment>
+S3_ACCESS_KEY_ID: <S3 key for image uploads>
+S3_SECRET_ACCESS_KEY: <S3 secret for that key>
+DEBUG: False
+GA_TRACKING_CODE: <Google Analytics tracking code>
+SECRET_KEY: <Encryption key for this deployment, `cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 32 | head -n 1` in shell will work>
+```
