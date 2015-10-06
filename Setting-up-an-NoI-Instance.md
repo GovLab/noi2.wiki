@@ -36,3 +36,13 @@ DEBUG: False
 GA_TRACKING_CODE: <Google Analytics tracking code>
 SECRET_KEY: <Encryption key for this deployment, `cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 32 | head -n 1` in shell will work>
 ```
+
+  * Some of these credentials can be obtained from prior installations.
+  * Other customizations (about text, questionnaire ordering, language, etc.) should be made in [deployments.yaml](https://github.com/GovLab/noi2/blob/master/app/data/deployments.yaml).  You'll need to branch these changes off of `stable`, and make sure to re-tag the new commit as `stable`.
+
+5. Set up https
+
+  * Make sure you have a cert that will work for your subdomain, or are using a wildcard
+  * Uncomment all the lines in [conf/ssl/ssl.conf](https://github.com/GovLab/noi2/blob/master/conf/ssl/ssl.conf).
+  * Add additional `ssl_ciphers`, `ssl_prefer_server_ciphers`, and `ssl_dhparam` from another deployment if they're available.
+  * Create a directory `.keys` if it does not yet exist, and add the files `dhparams.pem`, `noi-ssl-certificate`, and `noi-ssl-key` with relevant keys and certs.
