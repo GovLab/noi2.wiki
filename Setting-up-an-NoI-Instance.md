@@ -46,3 +46,9 @@ SECRET_KEY: <Encryption key for this deployment, `cat /dev/urandom | tr -dc 'a-z
   * Uncomment all the lines in [conf/ssl/ssl.conf](https://github.com/GovLab/noi2/blob/master/conf/ssl/ssl.conf).
   * Add additional `ssl_ciphers`, `ssl_prefer_server_ciphers`, and `ssl_dhparam` from another deployment if they're available.
   * Create a directory `.keys` if it does not yet exist, and add the files `dhparams.pem`, `noi-ssl-certificate`, and `noi-ssl-key` with relevant keys and certs.
+
+6. Run it!
+
+  * `./deploy.sh` should get everything rolling
+  * If you initially get a 502, the migrations may have gotten stuck.  Go back to the terminal and run `docker-compose stop`, then `./deploy.sh` again.
+  * To view logs, run `docker-compose logs`.
