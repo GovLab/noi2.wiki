@@ -14,7 +14,7 @@
 ### Signup
 
 - [x] Signup endpoint #1 to receive first name/last name/email/password/confirm (1/2 day)
-- [ ] Possibility to show "please check your email" for `EMAIL_REGEX` activated deployments (1/2 day)
+- [ ] ~~Possibility to show "please check your email" for `EMAIL_REGEX` activated deployments (1/2 day)~~
 - [x] Signup endpoint #2 to receive org/type of org/position/location (1/2 day)
 - [x] Signup endpoint #3 to prompt user to pick innovation area (1/2 day)
 - [x] Expertise endpoints that allow for one-by-one selection of level (2 days)
@@ -22,7 +22,8 @@
 
 ### Other
 
-- [ ] Queries to generate visual for "View the Network" pages #1 & #2
+- [ ] ~~Queries to generate visual for "View the Network" pages #1 & #2~~
+- [ ] Queries to generate "View the Network" bubbles
 - [ ] For public profile page, provide alternate editable view if user clicks the pencil
 
 ## Larger architectural changes
